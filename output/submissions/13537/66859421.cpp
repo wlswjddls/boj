@@ -1,0 +1,99 @@
+#include<stdio.h>
+#include<vector>
+#include<algorithm>
+
+using namespace std;
+
+int left, right;
+int n, m, s, e, k, sa = 1;
+int a[100003];
+vector<int> arr[400003];
+vector<int> v;
+vector<int> b, ba;
+
+void merge(int p)
+{
+
+	if (p == 0) return;
+
+	left = arr[p * 2].size();
+	right = arr[p * 2 + 1].size();
+	while (left && right)
+	{
+		if (arr[p * 2][arr[p * 2].size() - left] > arr[p * 2 + 1][arr[p * 2 + 1].size() - right])
+		{
+			arr[p].push_back(arr[p * 2 + 1][arr[p * 2 + 1].size() - right]);
+			right--;
+		}
+		else
+		{
+			arr[p].push_back(arr[p * 2][arr[p * 2].size() - left]);
+			left--;
+		}
+	}
+	while (left > 0)
+	{
+		arr[p].push_back(arr[p * 2][arr[p * 2].size() - left]);
+		left--;
+	}
+	while (right > 0)
+	{
+		arr[p].push_back(arr[p * 2 + 1][arr[p * 2 + 1].size() - right]);
+		right--;
+	}
+
+	merge(p -= 1);
+}
+
+void bt(int sx, int ex, int p)
+{
+	if (s > ex || e < sx) return;
+	if (sx > ex) return;
+
+	if (s <= sx && ex <= e)
+	{
+		v.push_back(p);
+		return;
+	}
+
+	bt(sx, (sx + ex) / 2, p * 2);
+	bt((sx + ex) / 2 + 1, ex, p * 2 + 1);
+}
+
+
+int main()
+{
+	scanf("%d", &n);
+	while (n > sa) sa *= 2;
+	for (int i = 1; i <= n; i++)
+	{
+		scanf("%d", &a[i]);
+		arr[sa + i - 1].push_back(a[i]);
+	}
+	merge(sa - 1);
+	scanf("%d", &m);
+	for (int i = 1; i <= m; i++)
+	{
+		
+		
+		scanf("%d %d %d", &s, &e, &k);
+		bt(1, sa, 1);
+        int ta = e-s+1;
+		for(int j=0; j<v.size(); j++)
+        {
+            if(arr[v[j]][arr[v[j]].size()]>=k)
+            {
+                vector<int >::iterator t;
+			    t = upper_bound(b.begin(), b.end(), k);
+			    
+			    ta = ta - *t;
+            }
+        }
+		printf("%d\n", ta + 1);
+
+	}
+
+
+
+	return 0;
+}

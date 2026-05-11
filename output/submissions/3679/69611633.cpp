@@ -1,0 +1,55 @@
+#include<stdio.h>
+#include<algorithm>
+#include<vector>
+#include<cmath>
+
+using namespace std;
+
+long long ccw(long long x1, long long y1, long long x2, long long y2, long long x3, long long y3)
+{
+	long long res;
+	res = (x1 * y2 + x2 * y3 + x3 * y1) - (x1 * y3 + x2 * y1 + x3 * y2);
+
+	return res;
+}
+struct da
+{
+	long long x, y,p;
+}arr[100003];
+
+bool cmd1(da a, da b)
+{
+	return a.y < b.y || (a.y == b.y && a.x < b.x);
+}
+
+bool cmd2(da a, da b)
+{
+	long long k = ccw(arr[1].x, arr[1].y, a.x, a.y, b.x, b.y);
+	return k > 0 || (k == 0 && (a.x < b.x || (a.x == b.x && a.y < b.y)));
+}
+
+
+long long n,t;
+
+int main()
+{
+	scanf("%lld", &t);
+	for (int j = 1; j <= t; j++)
+	{
+		scanf("%lld", &n);
+		for (int i = 1; i <= n; i++)
+		{
+			scanf("%lld %lld", &arr[i].x, &arr[i].y);
+			arr[i].p = i;
+		}
+		sort(arr + 1, arr + n + 1, cmd1);
+		sort(arr + 2, arr + n + 1, cmd2);
+
+		for (int i = 1; i <= n; i++)
+		{
+			printf("%lld ", arr[i].p - 1);
+		}
+		printf("\n");
+	}
+	return 0;
+}

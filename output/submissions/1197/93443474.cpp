@@ -1,0 +1,78 @@
+#include<iostream>
+#include<algorithm>
+
+using namespace std;
+
+struct da
+{
+
+	int s, e, v;
+}a[10003];
+
+bool cmd(da a, da b)
+{
+	return a.v < b.v;
+}
+
+int arr[10003];
+int n, m, ans, val;
+
+int main()
+{
+	cin >> n >> m;
+
+	ans = val = 0;
+
+	for (int i = 1; i <= m; i++)
+	{
+		cin >> a[i].s >> a[i].e >> a[i].v;
+
+	}
+	sort(a + 1, a + m + 1, cmd);
+
+	for (int i = 1; i <= m; i++)
+	{
+		if (arr[a[i].s] == 0)
+		{
+			
+			arr[a[i].s] = a[i].s;
+		}
+		
+		if (arr[a[i].e] == 0)
+		{
+			ans++;
+			val += a[i].v;
+			arr[a[i].e] = arr[a[i].s];
+		}
+		else if(arr[a[i].e] != arr[a[i].s])
+		{
+			int ex1,ex2;
+			ex1 = a[i].s;
+			ex2 = a[i].e;
+
+			while(arr[ex1]!=ex1)
+			{
+				ex1 = arr[ex1];
+			}
+			while (arr[ex2] != ex2)
+			{
+				ex2 = arr[ex2];
+			}
+
+			if(ex1!=ex2)
+			{
+				ans++;
+				val += a[i].v;
+				arr[ex1] = ex2;
+			}
+		}
+		if (ans == n - 1) break;
+
+	}
+	
+	cout << val;
+
+
+
+	return 0;
+}

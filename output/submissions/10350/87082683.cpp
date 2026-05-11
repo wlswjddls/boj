@@ -1,0 +1,44 @@
+#include<iostream>
+#include<algorithm>
+#include<cmath>
+
+using namespace std;
+
+long long n;
+long long arr[20003],t=0;
+double k;
+
+void prefix(long long x)
+{
+    for(int i=x; i<=x+n-1; i++)
+    {
+        arr[i]-=arr[x-1];
+        if(i==x+n-1)
+        {
+            arr[i]=k;
+        }
+        if(arr[i]>=0) continue;
+        t+=(long long)ceil((double)-arr[i]/(double)k);
+    }
+}
+
+int main()
+{
+    
+    cin>>n;
+    arr[0]=0;
+    for(int i=1; i<=n; i++)
+    {
+        cin>>arr[i];
+        arr[i]+=arr[i-1];
+    }
+    k=arr[n];
+    for(int i=1; i<=n; i++)
+    {
+        prefix(i);
+    }
+    cout<<t<<"\n";
+    
+    
+    return 0;
+}

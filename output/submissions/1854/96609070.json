@@ -1,0 +1,11 @@
+{
+  "submissionId": 96609070,
+  "problemId": 1854,
+  "problemTitle": "K번째 최단경로 찾기",
+  "result": "런타임 에러 (OutOfBounds)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 1634,
+  "submittedAt": "2025년 7월 22일 13:36:26"
+}

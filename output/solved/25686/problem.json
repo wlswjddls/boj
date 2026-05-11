@@ -1,0 +1,18 @@
+{
+  "problemId": 25686,
+  "title": "1차원",
+  "timeLimit": "1 초",
+  "memoryLimit": "512 MB",
+  "description": "<p>다음 조건 1, 2를 만족하는 1차원 배열 $[a_1, a_2, \\cdots, a_N]$ 중 하나를 구하는 프로그램을 작성하세요.</p>\n\n<ul>\n\t<li>조건 1: $[a_1, a_2, \\cdots, a_N]$은 $[1, 2, \\cdots, N]$의 순열입니다.</li>\n\t<li>조건 2: $1 \\le i &lt; k &lt; j \\le N$, $a_k=\\frac{a_i + a_j}{2}$를 만족하는 $(i, j, k)$ 쌍이 존재하지 않습니다.</li>\n</ul>",
+  "inputDesc": "<p>첫 번째 줄에 양의 정수 $N$이 주어집니다.</p>",
+  "outputDesc": "<p>첫 번째 줄에 문제의 조건을 만족하는 $a_1, a_2, \\ldots, a_N$을 출력합니다. 만약 답이 존재하지 않으면, <code><samp>-1</samp></code>만 출력합니다.</p>",
+  "tags": [
+    "성공",
+    "서브태스크",
+    "스페셜 저지",
+    "해 구성하기",
+    "분할 정복",
+    "홀짝성"
+  ],
+  "fetchedAt": "2026-04-26T12:48:28.654Z"
+}

@@ -1,0 +1,11 @@
+{
+  "submissionId": 77987467,
+  "problemId": 11401,
+  "problemTitle": "이항 계수 3",
+  "result": "시간 초과",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 849,
+  "submittedAt": "2024년 5월 7일 16:43:56"
+}

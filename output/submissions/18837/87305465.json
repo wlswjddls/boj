@@ -1,0 +1,11 @@
+{
+  "submissionId": 87305465,
+  "problemId": 18837,
+  "problemTitle": "가장 긴 증가하는 부분 수열 K",
+  "result": "맞았습니다!!",
+  "memory": 411480,
+  "time": 88,
+  "language": "C++17 / 수정",
+  "codeLength": 5080,
+  "submittedAt": "2024년 12월 9일 16:00:15"
+}

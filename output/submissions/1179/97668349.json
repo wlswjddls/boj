@@ -1,0 +1,11 @@
+{
+  "submissionId": 97668349,
+  "problemId": 1179,
+  "problemTitle": "마지막 요세푸스 문제",
+  "result": "런타임 에러 (DivisionByZero)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++20 / 수정",
+  "codeLength": 378,
+  "submittedAt": "2025년 8월 20일 22:06:42"
+}

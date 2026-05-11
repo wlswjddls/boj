@@ -1,0 +1,11 @@
+{
+  "submissionId": 68911087,
+  "problemId": 8462,
+  "problemTitle": "배열의 힘",
+  "result": "런타임 에러 (OutOfBounds)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 1672,
+  "submittedAt": "2023년 11월 6일 13:32:40"
+}

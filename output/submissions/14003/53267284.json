@@ -1,0 +1,11 @@
+{
+  "submissionId": 53267284,
+  "problemId": 14003,
+  "problemTitle": "가장 긴 증가하는 부분 수열 5",
+  "result": "런타임 에러",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 (Clang) / 수정",
+  "codeLength": 1246,
+  "submittedAt": "2022년 12월 30일 17:33:31"
+}

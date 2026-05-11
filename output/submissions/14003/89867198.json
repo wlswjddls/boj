@@ -1,0 +1,11 @@
+{
+  "submissionId": 89867198,
+  "problemId": 14003,
+  "problemTitle": "가장 긴 증가하는 부분 수열 5",
+  "result": "시간 초과",
+  "memory": 0,
+  "time": 0,
+  "language": "Python 3 / 수정",
+  "codeLength": 1165,
+  "submittedAt": "2025년 2월 10일 17:54:53"
+}

@@ -1,0 +1,45 @@
+#include<stdio.h>
+#include<vector>
+
+using namespace std;
+
+vector <int> arr[55];
+int c=0;
+int n,s;
+
+void dp(int a)
+{
+    if(arr[a].size()==1&&arr[a][0]==s+1) c++;
+	if(arr[a].size()==0) c++;
+	for(int i=1; i<=arr[a].size(); i++)
+	{
+		
+		if(arr[a][i-1]>0)
+		{
+			dp(arr[a][i-1]);
+		}
+	}
+	
+	
+}
+
+int main()
+{
+	
+	scanf("%d",&n);
+	for(int i=1; i<=n; i++)
+	{
+		scanf("%d",&s);
+		arr[s+1].push_back(i);
+	}
+	scanf("%d",&s);
+	while(arr[s+1].size())
+	{
+		arr[s+1].pop_back();
+	}
+	dp(0);
+	c--;
+	printf("%d",c);
+	
+	return 0;
+}

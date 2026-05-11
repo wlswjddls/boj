@@ -1,0 +1,125 @@
+#include<stdio.h>
+#include<iostream>
+#include<queue>
+#include<vector>
+#include<climits>
+#include<algorithm>
+
+using namespace std;
+
+int cnt = 0;
+vector<vector<int>> adj, cap, flo ,sdis;
+
+int flow(int sour, int dest)
+{
+    int sum = 0;
+
+    while (true)
+    {
+        int dis[10000];
+        fill(dis,dis + 10000, 100000);
+        int p[10000];
+        fill(p, p + 10000, 0);
+        dis[sour] = 0;
+        queue<int> q;
+        q.push(sour);
+        bool isInQueue[10000] = {};
+        isInQueue[sour] = true;
+
+        while (!q.empty())
+        {
+            int x = q.front();
+            q.pop();
+            isInQueue[x] = false;
+            for (int i = 0; i < adj[x].size(); i++)
+            {
+                int y = adj[x][i];
+
+                if (cap[x][y] - flo[x][y] > 0 && dis[x] +sdis[x][y] < dis[y])
+                {
+                    dis[y] = dis[x] + sdis[x][y];
+                    p[y] = x;
+                    if (!isInQueue[y])
+                    {
+                        isInQueue[y] = true;
+                        q.push(y);
+                    }
+                }
+            }
+        }
+        if (!p[dest]) break;
+        
+        int val = INT_MAX;
+
+        for (int i = dest; i != sour; i = p[i])
+        {
+            val = min(val, cap[p[i]][i] - flo[p[i]][i]);
+        }
+        for (int i = dest; i != sour; i = p[i])
+        {
+            cnt += (val*sdis[p[i]][i]);
+            flo[p[i]][i] += val;
+            flo[i][p[i]] -= val;
+        }
+        sum += val;
+    }
+
+    return sum;
+}
+
+int main()
+{
+
+    int N,M;
+    cin >> N >> M;
+
+    adj.resize(1005);
+    cap.resize(1005, vector<int>(1005));
+    
+    sdis.resize(1005, vector<int>(1005));
+
+    for(int i=1; i<=N; i++)
+    {
+
+        int a, b , c;
+        cin >> a;
+        while (a--)
+        {
+            cin >> b >> c;
+
+            adj[i+1].push_back(b+401);
+            adj[b+401].push_back(i+1);
+
+            sdis[i + 1][b + 401] = c;
+            sdis[b + 401][i + 1] = -c;
+
+            cap[i+1][b+401] = 1;
+        }
+        adj[1].push_back(i+1);
+        adj[i+1].push_back(1);
+        
+        sdis[1][i + 1] = 0;
+        sdis[i + 1][1] = 0;
+
+
+        cap[1][i+1] = 1;
+    }
+    for (int i = 402; i <= M + 401 + N; i++)
+    {
+        adj[i].push_back(901);
+        adj[901].push_back(i);
+
+        sdis[i][901]=0;
+        sdis[901][i]=0;
+
+        cap[i][901] = 1;
+
+    }
+
+    flo.resize(1005, vector<int>(1005));
+
+    cout << flow(1, 901);
+    printf("\n%d", cnt);
+
+    return 0;
+}

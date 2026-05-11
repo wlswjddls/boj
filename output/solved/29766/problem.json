@@ -1,0 +1,15 @@
+{
+  "problemId": 29766,
+  "title": "DKSH 찾기",
+  "timeLimit": "1 초",
+  "memoryLimit": "1024 MB",
+  "description": "<p style=\"text-align: center;\"><img alt=\"\" longdesc=\"\" src=\"https://upload.acmicpc.net/2b37369e-1aaf-47a9-8250-8cee10eca7eb/-/crop/4500x2026/0,1150/-/preview/\" style=\"height: 180px; width: 400px;\" title=\"\"></p>\n\n<p>학교의 로고인 DKSH는 Dankook University Software High School의 약자이다.</p>\n\n<p><code>D</code>, <code>K</code>, <code>S</code>, <code>H</code>로만 이루어진 문자열이 주어진다. 이 문자열에서 <code>DKSH</code>가 몇 번 나타나는지 구해보자.</p>",
+  "inputDesc": "<p>첫째 줄에 문자열이 입력된다. 문자열의 길이는 $1\\,000$을 넘지 않는다.</p>",
+  "outputDesc": "<p>첫째 줄에 입력된 문자열에서 <code>DKSH</code>가 몇 번 나타나는지 출력한다.</p>",
+  "tags": [
+    "성공",
+    "구현",
+    "문자열"
+  ],
+  "fetchedAt": "2026-04-26T12:51:00.041Z"
+}

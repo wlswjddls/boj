@@ -1,0 +1,86 @@
+#include<iostream>
+#include<algorithm>
+
+using namespace std;
+
+
+
+struct da
+{
+    long long val,ind;
+}arr[400003],ans;
+
+long long a,b,c;
+long long n,m,sex=1;
+
+void updata(int p)
+{
+    if(p<1) return;
+    if(arr[p*2].val>arr[p*2+1].val)
+    {
+        arr[p].val=arr[p*2+1].val;
+        arr[p].ind=arr[p*2+1].ind;
+    }
+    else if(arr[p*2].val<=arr[p*2+1].val)
+    {
+        arr[p].val=arr[p*2].val;
+        arr[p].ind=arr[p*2].ind;
+    }
+    updata(p/2);
+}
+
+void tree_find(int s, int e, int p)
+{
+    if(s>e) return;
+    if(e<b||s>c) return;
+    if(b<=s&&e<=c)
+    {
+        if(arr[p].val<ans.val)
+        {
+            ans.val=arr[p].val;
+            ans.ind=arr[p].ind;
+        }
+        else if(arr[p].val==ans.val)
+        {
+            ans.ind=min(ans.ind,arr[p].ind);
+        }
+        return;
+    }
+    tree_find(s,(s+e)/2,p*2);
+    tree_find((s+e)/2+1,e,p*2+1);
+}
+
+int main()
+{
+    ios_base :: sync_with_stdio(false);
+    cin.tie(NULL);
+    cout.tie(NULL);
+    
+    cin>>n;
+    while(sex<n) sex*=2;
+    for(int i=1; i<=n; i++)
+    {
+        cin>>m;
+        arr[i+sex-1].val=m;
+        arr[i+sex-1].ind=i;
+        updata((i+sex-1)/2);
+    }
+    cin>>m;
+    for(int i=1; i<=m; i++)
+    {
+        cin>>a>>b>>c;
+        if(a==1)
+        {
+            arr[b+sex-1].val=c;
+            updata((b+sex-1)/2);
+        }
+        else
+        {
+            ans.val=1000000003;
+            ans.ind=1000000;
+            tree_find(1,sex,1);
+            cout<<ans.ind<<"\n";
+        }
+    }
+    return 0;
+}

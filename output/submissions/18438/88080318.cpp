@@ -1,0 +1,101 @@
+#include<iostream>
+#include<string>
+#include<vector>
+
+using namespace std;
+
+string a,b;
+int arr1[7004],arr2[7004],save[7004];
+
+vector<char> ans;
+
+
+void lcs(int sx, int sy, int ex, int ey)
+{
+    if(sx==ex)
+    {
+        for(int i=sy; i<=ey; i++)
+        {
+            if(a[sx-1]==b[i-1])
+            {
+                ans.push_back(b[i-1]);
+                break;
+            }
+        }
+        
+        return;
+    }
+    
+    for(int i=sy-1; i<=ey+1; i++)
+    {
+        arr1[i]=arr2[i]=save[i]=0;
+    }
+    
+    int mid=(ex+sx)/2;
+    
+    for(int i=sx; i<=mid; i++)
+    {
+        for(int j=sy; j<=ey; j++)
+        {
+            arr2[j]=max(arr2[j-1],arr1[j]);
+            if(a[i-1]==b[j-1])
+            {
+                arr2[j]=arr1[j-1]+1;
+            }
+        }
+        for(int j=sy; j<=ey; j++)
+        {
+            arr1[j]=arr2[j];
+            arr2[j]=0;
+        }
+    }
+    for(int j=sy; j<=ey; j++)
+    {
+            save[j]=arr1[j];
+            arr1[j]=0;
+    }
+    
+    for(int i=ex; i>=mid+1; i--)
+    {
+        for(int j=ey; j>=sy; j--)
+        {
+            arr2[j]=max(arr2[j+1],arr1[j]);
+            if(a[i-1]==b[j-1])
+            {
+                arr2[j]=arr1[j+1]+1;
+            }
+        }
+        for(int j=sy; j<=ey; j++)
+        {
+            arr1[j]=arr2[j];
+            arr2[j]=0;
+        }
+    }
+    
+    int k=0,ki=0;
+    for(int i=sy-1; i<=ey; i++)
+    {
+        if(k<=save[i]+arr1[i+1])
+        {
+            k=save[i]+arr1[i+1];
+            ki=i;
+        }
+    }
+    
+    lcs(sx,sy,mid,ki);
+    lcs(mid+1,ki+1,ex,ey);
+}
+
+int main()
+{
+    cin>>a;
+    cin>>b;
+    lcs(1,1,a.length(),b.length());
+    cout<<ans.size()<<"\n";
+    for(int i=0; i<ans.size(); i++)
+    {
+        cout<<ans[i];
+    }
+    
+    return 0;
+}

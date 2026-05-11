@@ -1,0 +1,11 @@
+{
+  "submissionId": 69125925,
+  "problemId": 17353,
+  "problemTitle": "하늘에서 떨어지는 1, 2, ..., R-L+1개의 별",
+  "result": "런타임 에러 (IntegerOverflow)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 1989,
+  "submittedAt": "2023년 11월 11일 11:40:22"
+}

@@ -1,0 +1,11 @@
+{
+  "submissionId": 69006405,
+  "problemId": 2673,
+  "problemTitle": "교차하지 않는 원의 현들의 최대집합",
+  "result": "틀렸습니다",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 901,
+  "submittedAt": "2023년 11월 8일 13:54:52"
+}

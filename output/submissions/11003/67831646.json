@@ -1,0 +1,11 @@
+{
+  "submissionId": 67831646,
+  "problemId": 11003,
+  "problemTitle": "최솟값 찾기",
+  "result": "시간 초과",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 510,
+  "submittedAt": "2023년 10월 11일 14:59:13"
+}

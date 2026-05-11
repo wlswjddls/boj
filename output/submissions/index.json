@@ -1,0 +1,894 @@
+{
+  "totalCount": 1162,
+  "problems": [
+    {
+      "problemId": 1000,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1001,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 1002,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1006,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 1008,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 1010,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 1016,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 1017,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 1019,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 1028,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 1067,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 1068,
+      "submissionCount": 15
+    },
+    {
+      "problemId": 1092,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 1149,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1158,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1168,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1179,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 1197,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 1214,
+      "submissionCount": 10
+    },
+    {
+      "problemId": 1245,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 1271,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 1300,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1305,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1311,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 1322,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1330,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1463,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1517,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 1520,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 1557,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1624,
+      "submissionCount": 31
+    },
+    {
+      "problemId": 1629,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 1647,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 1671,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 1676,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 1697,
+      "submissionCount": 17
+    },
+    {
+      "problemId": 1708,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 1725,
+      "submissionCount": 12
+    },
+    {
+      "problemId": 1753,
+      "submissionCount": 11
+    },
+    {
+      "problemId": 1786,
+      "submissionCount": 9
+    },
+    {
+      "problemId": 1854,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 1922,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1932,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1937,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 1938,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 1958,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 1991,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2042,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 2133,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 2138,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 2166,
+      "submissionCount": 17
+    },
+    {
+      "problemId": 2188,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2206,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 2243,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2252,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2309,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2336,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 2338,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2357,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2420,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2438,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2451,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2475,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2493,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 2517,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2557,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2558,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2563,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2579,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 2587,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 2609,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2618,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2673,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 2739,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2741,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2742,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2747,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2748,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2749,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2751,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2839,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 2887,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 2912,
+      "submissionCount": 21
+    },
+    {
+      "problemId": 3015,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 3052,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 3197,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 3679,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 3687,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 4354,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 5719,
+      "submissionCount": 20
+    },
+    {
+      "problemId": 6086,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 6549,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 7562,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 7576,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 7578,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 7626,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 8462,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 9012,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 9251,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 9252,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 9376,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 9461,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 9465,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 9625,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 10167,
+      "submissionCount": 18
+    },
+    {
+      "problemId": 10350,
+      "submissionCount": 12
+    },
+    {
+      "problemId": 10476,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 10773,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 10809,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 10818,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 10826,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 10844,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 10868,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 10869,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 10870,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 10998,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 10999,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11003,
+      "submissionCount": 15
+    },
+    {
+      "problemId": 11025,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11048,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11053,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 11266,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11375,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11376,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11377,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11401,
+      "submissionCount": 20
+    },
+    {
+      "problemId": 11405,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 11406,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11407,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11408,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 11409,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11437,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 11438,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 11505,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 11658,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 12015,
+      "submissionCount": 11
+    },
+    {
+      "problemId": 12738,
+      "submissionCount": 74
+    },
+    {
+      "problemId": 13537,
+      "submissionCount": 23
+    },
+    {
+      "problemId": 13544,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 13547,
+      "submissionCount": 13
+    },
+    {
+      "problemId": 13548,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 13549,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 13711,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 13927,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 13976,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 14002,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 14003,
+      "submissionCount": 28
+    },
+    {
+      "problemId": 14281,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 14428,
+      "submissionCount": 9
+    },
+    {
+      "problemId": 14438,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 14865,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 14868,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 14897,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 14923,
+      "submissionCount": 12
+    },
+    {
+      "problemId": 14942,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 15678,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 16236,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 16496,
+      "submissionCount": 13
+    },
+    {
+      "problemId": 16562,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 16930,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 16975,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 16978,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 17071,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 17161,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 17353,
+      "submissionCount": 17
+    },
+    {
+      "problemId": 17408,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 17411,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 18185,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 18186,
+      "submissionCount": 10
+    },
+    {
+      "problemId": 18436,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 18438,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 18440,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 18837,
+      "submissionCount": 114
+    },
+    {
+      "problemId": 18838,
+      "submissionCount": 53
+    },
+    {
+      "problemId": 18892,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 19538,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 22944,
+      "submissionCount": 7
+    },
+    {
+      "problemId": 24505,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 25487,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 25686,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 27743,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 28068,
+      "submissionCount": 12
+    },
+    {
+      "problemId": 28417,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 28418,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 28419,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 28421,
+      "submissionCount": 8
+    },
+    {
+      "problemId": 28431,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 28432,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 28437,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 28444,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 28446,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 28453,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 28454,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 28455,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 28456,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 28457,
+      "submissionCount": 6
+    },
+    {
+      "problemId": 28464,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 28470,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 28471,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 28683,
+      "submissionCount": 21
+    },
+    {
+      "problemId": 28703,
+      "submissionCount": 5
+    },
+    {
+      "problemId": 28706,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29157,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29196,
+      "submissionCount": 3
+    },
+    {
+      "problemId": 29197,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29699,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29700,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29702,
+      "submissionCount": 4
+    },
+    {
+      "problemId": 29751,
+      "submissionCount": 2
+    },
+    {
+      "problemId": 29752,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29766,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29767,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 29790,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 30007,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 30008,
+      "submissionCount": 9
+    },
+    {
+      "problemId": 30033,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 30455,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 30456,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 30502,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 30503,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 34260,
+      "submissionCount": 1
+    },
+    {
+      "problemId": 34323,
+      "submissionCount": 1
+    }
+  ],
+  "lastUpdated": "2026-04-26T12:32:52.096Z"
+}

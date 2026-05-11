@@ -1,0 +1,46 @@
+#include<stdio.h>
+#include<algorithm>
+#include<string>
+#include<vector>
+
+using namespace std;
+
+struct da
+{
+	long long x, y;
+
+}v[1003];
+long long n, arr[1003];
+
+bool cmd1(da a, da b)
+{
+	return a.x * b.y + b.x > b.x * a.y + a.x;
+}
+
+int main()
+{
+	scanf("%d", &n);
+	for (int i = 1; i <= n; i++)
+	{
+		scanf("%d",&arr[i]);
+		v[i].x = arr[i];
+		if (arr[i] == 0)
+		{
+			v[i].y = 10;
+			continue;
+		}
+		v[i].y = 1;
+		while (arr[i])
+		{
+			v[i].y *= 10;
+			arr[i] /= 10;
+		}
+	}
+	sort(v + 1, v + n + 1, cmd1);
+	for (int i = 1; i <= n; i++)
+	{
+		printf("%d", v[i].x);
+	}
+
+	return 0;
+}

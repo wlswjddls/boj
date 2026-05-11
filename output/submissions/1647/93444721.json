@@ -1,0 +1,11 @@
+{
+  "submissionId": 93444721,
+  "problemId": 1647,
+  "problemTitle": "도시 분할 계획",
+  "result": "시간 초과",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 975,
+  "submittedAt": "2025년 4월 22일 14:36:02"
+}

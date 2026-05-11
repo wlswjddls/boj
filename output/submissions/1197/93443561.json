@@ -1,0 +1,11 @@
+{
+  "submissionId": 93443561,
+  "problemId": 1197,
+  "problemTitle": "최소 스패닝 트리",
+  "result": "런타임 에러 (OutOfBounds)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 888,
+  "submittedAt": "2025년 4월 22일 14:08:49"
+}

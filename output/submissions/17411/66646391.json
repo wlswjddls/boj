@@ -1,0 +1,11 @@
+{
+  "submissionId": 66646391,
+  "problemId": 17411,
+  "problemTitle": "가장 긴 증가하는 부분 수열 6",
+  "result": "맞았습니다!!",
+  "memory": 98772,
+  "time": 728,
+  "language": "C++17 / 수정",
+  "codeLength": 1463,
+  "submittedAt": "2023년 9월 15일 14:39:43"
+}

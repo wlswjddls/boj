@@ -1,0 +1,11 @@
+{
+  "submissionId": 66866041,
+  "problemId": 13537,
+  "problemTitle": "수열과 쿼리 1",
+  "result": "런타임 에러 (Segfault)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 1110,
+  "submittedAt": "2023년 9월 19일 19:46:08"
+}

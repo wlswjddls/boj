@@ -1,0 +1,11 @@
+{
+  "submissionId": 57532761,
+  "problemId": 1010,
+  "problemTitle": "다리 놓기",
+  "result": "런타임 에러 (OutOfBounds)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++11 / 수정",
+  "codeLength": 345,
+  "submittedAt": "2023년 3월 16일 16:35:23"
+}

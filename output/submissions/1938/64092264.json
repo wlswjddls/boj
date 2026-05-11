@@ -1,0 +1,11 @@
+{
+  "submissionId": 64092264,
+  "problemId": 1938,
+  "problemTitle": "통나무 옮기기",
+  "result": "런타임 에러 (OutOfBounds)",
+  "memory": 0,
+  "time": 0,
+  "language": "C++17 / 수정",
+  "codeLength": 1845,
+  "submittedAt": "2023년 7월 26일 16:13:23"
+}
